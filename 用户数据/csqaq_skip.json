@@ -1,0 +1,151 @@
+{
+ "note": "这些饰品没有可用的 csqaq good_id（印花/音乐盒/涂鸦/勋章等），同步价格时直接跳过，避免无效请求",
+ "good_ids": [],
+ "no_good_id_skins": [
+  {
+   "id": 2,
+   "name": "涂鸦 | 快枪手 (丁香)"
+  },
+  {
+   "id": 10,
+   "name": "库存存储组件"
+  },
+  {
+   "id": 15,
+   "name": "2025 年服役勋章"
+  },
+  {
+   "id": 18,
+   "name": "涂鸦 | 矬人 (酱紫)"
+  },
+  {
+   "id": 33,
+   "name": "涂鸦 | 盲狙 (棕褐)"
+  },
+  {
+   "id": 39,
+   "name": "5 年老兵硬币"
+  },
+  {
+   "id": 40,
+   "name": "音乐盒 | Valve，反恐精英：全球攻势"
+  },
+  {
+   "id": 47,
+   "name": "AK-47"
+  },
+  {
+   "id": 65,
+   "name": "涂鸦 | 烤焦 (血红)"
+  },
+  {
+   "id": 68,
+   "name": "全球攻势徽章"
+  },
+  {
+   "id": 74,
+   "name": "涂鸦 | 氯化钠 (灰色)"
+  },
+  {
+   "id": 76,
+   "name": "印花 | TYLOO (闪亮) | 2026年科隆锦标赛"
+  },
+  {
+   "id": 102,
+   "name": "SG 553 | 狩猎印花"
+  },
+  {
+   "id": 103,
+   "name": "变革武器箱"
+  },
+  {
+   "id": 108,
+   "name": "印花 | story (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 109,
+   "name": "印花 | BELCHONOKK (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 110,
+   "name": "印花 | kyxsan (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 111,
+   "name": "印花 | Bymas (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 112,
+   "name": "印花 | xertioN (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 113,
+   "name": "印花 | saadzin (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 114,
+   "name": "印花 | THUNDERdOWNUNDER (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 115,
+   "name": "印花 | Lynn Vision (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 116,
+   "name": "印花 | TYLOO (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 117,
+   "name": "印花 | NRG (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 118,
+   "name": "印花 | JamYoung (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 119,
+   "name": "印花 | Zero (Foil, Ranked)  | Cologne 2026"
+  },
+  {
+   "id": 120,
+   "name": "印花 | mezii (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 121,
+   "name": "印花 | Monte (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 122,
+   "name": "印花 | gafolo (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 123,
+   "name": "印花 | Swisher (Foil, Ranked) | Cologne 2026"
+  },
+  {
+   "id": 125,
+   "name": "封装的创世终端机"
+  },
+  {
+   "id": 126,
+   "name": "UMP-45 | 碧漩"
+  },
+  {
+   "id": 183,
+   "name": "2026 年服役勋章"
+  },
+  {
+   "id": 184,
+   "name": "印花 | xertioN (闪亮，排名) | 2026年科隆锦标赛"
+  },
+  {
+   "id": 191,
+   "name": "C4 炸弹"
+  },
+  {
+   "id": 192,
+   "name": "音乐盒 | Repiet & Julia Kleijn, 循环不息"
+  }
+ ],
+ "updated_at": "2026-11-18"
+}

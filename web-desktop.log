@@ -1,0 +1,39 @@
+2026-12-10 05:10:17,796 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,797 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,797 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,797 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,797 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,797 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "月租提醒" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "启动自动分析" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "启动同步悠悠Token" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "定时同步悠悠Token" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "启动绑定CSQAQ IP" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "定时绑定CSQAQ IP" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "每日价格抓取" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Added job "启动价格抓取" to job store "default"
+2026-12-10 05:10:17,798 INFO apscheduler.scheduler: Scheduler started
+2026-12-10 05:10:17,799 INFO app: 定时任务已启动: 月租提醒（每月1号）+ 开机自动分析（30秒后） + 悠悠Token同步（启动后5秒、每6小时） + CSQAQ IP绑定（启动后12秒、每6小时） + 每日价格抓取（每天 08:00，启动后90秒补跑一次）
+2026-12-10 05:10:17,801 INFO root: Opening desktop tracker on loopback port 62621
+2026-12-10 05:10:19,189 INFO werkzeug: 127.0.0.1 - - [10/Dec/2026 05:10:19] "GET / HTTP/1.1" 200 -
+2026-12-10 05:10:19,660 INFO werkzeug: 127.0.0.1 - - [10/Dec/2026 05:10:19] "GET /static/desktop/tailwind-3.4.17.js HTTP/1.1" 200 -
+2026-12-10 05:10:19,660 INFO werkzeug: 127.0.0.1 - - [10/Dec/2026 05:10:19] "GET /static/desktop/chart-4.4.7.umd.js HTTP/1.1" 200 -
+2026-12-10 05:10:20,225 INFO werkzeug: 127.0.0.1 - - [10/Dec/2026 05:10:20] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-12-10 05:10:22,808 INFO apscheduler.executors.default: Running job "启动同步悠悠Token (trigger: date[2026-12-10 05:10:22 CST], next run at: 2026-12-10 05:10:22 CST)" (scheduled at 2026-12-10 05:10:22.797010+08:00)
+2026-12-10 05:10:22,808 INFO apscheduler.scheduler: Removed job auto_sync_youpin_token_startup
+2026-12-10 05:10:22,809 INFO app: 悠悠 Token 已同步（来源: state）
+2026-12-10 05:10:22,809 INFO apscheduler.executors.default: Job "启动同步悠悠Token (trigger: date[2026-12-10 05:10:22 CST], next run at: 2026-12-10 05:10:22 CST)" executed successfully
+2026-12-10 05:10:29,809 INFO apscheduler.scheduler: Removed job auto_bind_csqaq_startup
+2026-12-10 05:10:29,809 INFO apscheduler.executors.default: Running job "启动绑定CSQAQ IP (trigger: date[2026-12-10 05:10:29 CST], next run at: 2026-12-10 05:10:29 CST)" (scheduled at 2026-12-10 05:10:29.797532+08:00)
+2026-12-10 05:10:29,889 INFO csqaq_api: CSQAQ 自动绑定 IP 成功: 绑定IP更新成功，当前绑定IP为：120.229.51.139
+2026-12-10 05:10:29,891 INFO app: CSQAQ 绑定 IP: 绑定IP更新成功，当前绑定IP为：120.229.51.139
+2026-12-10 05:10:29,892 INFO apscheduler.executors.default: Job "启动绑定CSQAQ IP (trigger: date[2026-12-10 05:10:29 CST], next run at: 2026-12-10 05:10:29 CST)" executed successfully
+2026-12-10 05:10:47,810 INFO apscheduler.scheduler: Removed job auto_analyze_startup
+2026-12-10 05:10:47,810 INFO apscheduler.executors.default: Running job "启动自动分析 (trigger: date[2026-12-10 05:10:47 CST], next run at: 2026-12-10 05:10:47 CST)" (scheduled at 2026-12-10 05:10:47.796484+08:00)
+2026-12-10 05:10:48,255 INFO youpin_api: 悠悠有品库存 API: Code=0 TotalCount=245
+2026-12-10 05:10:48,327 INFO app: 自动分析完成: 自动接受 0 件出租，1 件待确认
+2026-12-10 05:10:48,327 INFO apscheduler.executors.default: Job "启动自动分析 (trigger: date[2026-12-10 05:10:47 CST], next run at: 2026-12-10 05:10:47 CST)" executed successfully
+2026-12-10 05:10:54,174 INFO werkzeug: 127.0.0.1 - - [10/Dec/2026 05:10:54] "GET /api/price-change-report HTTP/1.1" 200 -
+2026-12-10 05:11:07,866 INFO apscheduler.scheduler: Scheduler has been shut down
