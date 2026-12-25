@@ -9,7 +9,7 @@ local shield="qc_dvalin_shield"
 local hit="qc_dvalin_hit-turn"
 local spent="qc_dvalin_cast-phase"
 function playMatch(...)
- z={blockedCast=0,fee=0,empty=0,declined=0,initial=0,blocks=0,renew=0,phases=0,ready=0,uses=0,two=0,targets=0,paid=0,wing=0,bonus=0,wHand=0,wEquip=0,attempt=0,actual=0,chain=0,finish=0,noRenew=0,none=0,refused=0,skipped=0}
+ z={free=0,defCost=0,held=0,blockedCast=0,fee=0,empty=0,declined=0,initial=0,blocks=0,renew=0,phases=0,ready=0,uses=0,two=0,targets=0,paid=0,wing=0,bonus=0,wHand=0,wEquip=0,attempt=0,actual=0,chain=0,finish=0,noRenew=0,none=0,refused=0,skipped=0}
  return old(...)
 end
 function olAIEvents()local a=json.decode(ev());a.dvalin=z;return json.encode(a) end
@@ -24,8 +24,20 @@ armor:addEffect("prohibit",{
 })
 armor:addEffect(fk.DamageInflicted,{
  can_trigger=function(_,_,t,p,d)return t==p and p:hasSkill(armor.name) and up(p) and d.damage>0 and not d.isVirtualDMG end,
- on_use=function(_,_,_,p,d)
-  p.room:setPlayerMark(p,shield,0);z.blocks=z.blocks+1;d:changeDamage(-1)
+ on_cost=function(self,e,t,p,d)
+  local id=Q.material(p,"h")[1]
+  if not id then return false end
+  local card=Fk:getCardById(id)
+  if p.hp>d.damage and (card.trueName=="peach" or card.trueName=="ex_nihilo") then return false end
+  e:setCostData(self,{id=id})
+  return true
+ end,
+ on_use=function(self,e,t,p,d)
+  local id=e:getCostData(self).id
+  assert(table.contains(p:getCardIds("h"),id) and not p:prohibitDiscard(id))
+  p.room:setPlayerMark(p,shield,0)
+  p.room:throwCard({id},armor.name,p,p)
+  z.defCost=z.defCost+1;z.blocks=z.blocks+1;d:changeDamage(-1)
  end,
 })
 armor:addEffect(fk.HpChanged,{
@@ -47,12 +59,13 @@ armor:addEffect(fk.EventPhaseStart,{
    z.phases=z.phases+1;if up(p) then z.ready=z.ready+1 end
   elseif p.phase==Player.Finish then
    z.finish=z.finish+1
+   if up(p) then z.held=z.held+1 else z.held=0 end
    if p:getMark(hit)>0 then z.noRenew=z.noRenew+1 end
   end
  end,
- can_trigger=function(_,_,t,p)return t==p and p.phase==Player.Finish and p:hasSkill(armor.name) and not up(p) and p:getMark(hit)==0 end,
+ can_trigger=function(_,_,t,p)return t==p and p.phase==Player.Play and p:hasSkill(armor.name) and not up(p) end,
  on_cost=function(self,e,t,p)
-  local ids=Q.material(p,"h")
+  local ids=Q.material(p,"he")
   if #ids==0 then z.empty=z.empty+1;return false end
   local id=ids[1]
   local c=Fk:getCardById(id)
@@ -63,9 +76,9 @@ armor:addEffect(fk.EventPhaseStart,{
  end,
  on_use=function(self,e,t,p)
   local id=e:getCostData(self).id
-  assert(table.contains(p:getCardIds("h"),id) and not p:prohibitDiscard(id) and not up(p) and p:getMark(hit)==0)
+  assert(table.contains(p:getCardIds("he"),id) and not p:prohibitDiscard(id) and not up(p) and p.phase==Player.Play)
   p.room:throwCard({id},armor.name,p,p);z.fee=z.fee+1
-  if not p.dead then p.room:setPlayerMark(p,shield,1);z.renew=z.renew+1 end
+  if not p.dead then p.room:setPlayerMark(p,shield,1);z.renew=z.renew+1;z.ready=z.ready+1 end
  end,
 })
 local function wing(c)return c.sub_type==Card.SubtypeOffensiveRide or c.sub_type==Card.SubtypeDefensiveRide end
@@ -94,7 +107,7 @@ gale:addEffect("active",{
  on_use=function(_,r,e)
   local p=e.from;assert(up(p) and #e.tos>=1 and #e.tos<=2 and p:getMark(spent)==0)
   r:setPlayerMark(p,spent,1);r:setPlayerMark(p,shield,0)
-  z.uses=z.uses+1;if #e.tos==2 then z.two=z.two+1 end
+  z.held=0;z.uses=z.uses+1;if #e.tos==2 then z.two=z.two+1 end
   for _,t in ipairs(e.tos) do
    assert(t~=p)
    if t.dead then z.skipped=z.skipped+1 else
@@ -116,6 +129,32 @@ gale:addEffect("active",{
   end
  end,
 })
+local function spendShield(p, candidates)
+  local threats = 0
+  local exposed = false
+  for _, entry in ipairs(candidates) do
+    local enemy = entry.t
+    if enemy:isNude() then
+      if enemy.hp == 1 then return true end
+      exposed = true
+    elseif enemy:getHandcardNum() > 0 and enemy:inMyAttackRange(p) then
+      threats = threats + 1
+    end
+  end
+  if z.held >= 2 then return true end
+  if p.hp == 1 and threats > 0 then return false end
+  if exposed then return true end
+  if #candidates >= 2 then
+    return p.hp > 2 or threats < 2
+  end
+  local enemy = candidates[1].t
+  if enemy:getEquipment(Card.SubtypeDefensiveRide) or enemy:getEquipment(Card.SubtypeOffensiveRide) then
+    return false
+  end
+  return enemy:getHandcardNum() == 1 and #enemy:getCardIds("e") == 0
+    and p.hp >= 2 and (enemy.hp <= 2 or p:getHandcardNum() > p.hp)
+end
+
 local play=SmartAI.handlePlayCard
 function SmartAI:handlePlayCard()
  local p=self.player
@@ -123,12 +162,12 @@ function SmartAI:handlePlayCard()
   local candidates={}
   for _,t in ipairs(p.room:getOtherPlayers(p,false))do
    if P.enemy(p,t) then
-    local v=P.priority(p,t)+(t:isNude() and 10 or 0)+(t.hp==1 and 6 or 0)-(t:getEquipment(Card.SubtypeDefensiveRide) and 3 or 0)-(t:getEquipment(Card.SubtypeOffensiveRide) and 3 or 0)
+    local v=P.priority(p,t)+(t:isNude() and (t.hp==1 and 1000 or 10) or 0)+(t.hp==1 and 6 or 0)-(t:getEquipment(Card.SubtypeDefensiveRide) and 3 or 0)-(t:getEquipment(Card.SubtypeOffensiveRide) and 3 or 0)
     table.insert(candidates,{t=t,v=v})
    end
   end
   table.sort(candidates,function(a,b)return a.v>b.v or (a.v==b.v and a.t.seat<b.t.seat) end)
-  if #candidates>0 and (p.hp>1 or #candidates>1 or candidates[1].t:isNude() or p:getMark(hit)==0) then
+  if #candidates > 0 and spendShield(p, candidates) then
    local ids={candidates[1].t.id}
    if candidates[2] then ids[2]=candidates[2].t.id end
    return {card={skill=gale.name,subcards={}},targets=ids}
