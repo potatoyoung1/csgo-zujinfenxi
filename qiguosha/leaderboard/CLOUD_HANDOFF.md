@@ -4,12 +4,14 @@
 
 ## 1. 接手时先恢复已有工作
 
+由「云端对打助手」统一调度和发布。运行包位于 `qiguosha/20261221/inputs/qgs-cloud.zip`。该助手已恢复基础有效局 114,281 局，后续按增量继续。
+
 - 仓库为 `potatoyoung1/csgo-zujinfenxi`，评测分支为 `qiguosha-benchmark`。新环境可能从 `main` 初始化。评测请使用该分支的独立检出或工作目录。[评测分支](https://github.com/potatoyoung1/csgo-zujinfenxi/tree/qiguosha-benchmark)
 - 程序入口为 `qiguosha/leaderboard/` 的 `README.md`、`ranking.py`、`rebuild_base.py`、`replay_heroes.py`。使用 Python 3.10+、NumPy 及已部署的对局 worker，普通 Python 启动，保留断言。仓库内有赛程和部分归档，完整运行引擎及各期数据库可能仍在旧云端工作区。[评测程序](https://github.com/potatoyoung1/csgo-zujinfenxi/tree/qiguosha-benchmark/qiguosha/leaderboard)
 - 先确认新环境能访问评测分支、下方固定看板，以及可恢复的旧 worker、配置、数据库或 GitHub 分片。检查目前仍在运行的任务、最新批次、完成范围、已隔离场次和可续跑游标。目录以云端实际位置为准。已完成成绩优先复用。若缺 worker 或存档，说明缺哪项和恢复需要的最小文件。
 - 基础赛程在 `qiguosha/20261221/index.json` 与 `plan-b*.jsonl.gz`，已上传结果按批次有 `catalog.json`。旧的前两批增量要以修订后的结果为准。各批通过原始对局编号、计分席和哈希核对，先读索引，按需取新增或变更分片。[基础赛程](https://github.com/potatoyoung1/csgo-zujinfenxi/tree/qiguosha-benchmark/qiguosha/20261221)
 - 最后已知发布版是 v2.1，57 位原型、42 位自制，计划 145,505 局。实际已完成和有效局数以看板及结果库为准。最近可定位的输入为 `delta-20261224-dehya`，共 3,894 局，原始编号 141611–145504。[迪希雅评测输入](https://github.com/potatoyoung1/csgo-zujinfenxi/blob/199e310b4f2fb3972ca491d2df13a1b7733989df/qiguosha/20261221/inputs/delta-20261224-dehya.json)
-- 固定发布入口是原来的七国杀强度看板。接手时记下原入口、最新发布版本和最近一次成功输出目录，后续沿用。工作区的固定生成入口是 `七国杀强度总榜/强度榜.md`。[七国杀强度看板](https://chatgpt.com/space/page_dde46a46a82881918285f33c122606e5)
+- 固定发布入口是原来的七国杀强度看板。接手时记下原入口、最新发布版本和最近一次成功输出目录，后续沿用。工作区的固定生成入口是 `七国杀强度总榜/强度榜.md`。[七国杀强度看板](https://chatgpt.com/space/page_37c023c3755c8191a1d44a4e8ec9f377)
 
 ## 2. 双池和计分
 
