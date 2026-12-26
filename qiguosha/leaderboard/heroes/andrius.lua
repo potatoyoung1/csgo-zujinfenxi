@@ -135,11 +135,21 @@ hunt:addEffect(fk.EventPhaseStart, {
     else
       local t=prey(p)
       clear(p)
-      local id=Q.material(p,"h")[1]
+      local ids=Q.material(p,"h")
+      local id=ids[1]
+      if legal(p,t,slash(false)) then
+       stats.ready=(stats.ready or 0)+1
+       if #ids>0 then stats.have=(stats.have or 0)+1 end
+      end
+      id=Q.material(p,"h",function(c)return c.type==Card.TypeBasic end)[1]
+      if not id and #ids>0 and legal(p,t,slash(false))then stats.noneBasic=(stats.noneBasic or 0)+1 end
       if not id or not legal(p,t,slash(false)) then stats.noPay=(stats.noPay or 0)+1;return end
       local c=Fk:getCardById(id)
       if (c.trueName=="peach" and p.hp<=2 or c.trueName=="ex_nihilo") and t.hp>1 then stats.reserve=(stats.reserve or 0)+1;return end
       assert(table.contains(p:getCardIds("h"),id) and not p:prohibitDiscard(id))
+      assert(c.type==Card.TypeBasic)
+      local key="pay_"..(c.type==Card.TypeBasic and c.trueName or "other")
+      stats[key]=(stats[key]or 0)+1
       p.room:throwCard({id},hunt.name,p,p)
       stats.paid=(stats.paid or 0)+1
       strike(p,t,false)
