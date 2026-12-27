@@ -6,7 +6,7 @@ Q.nation.qc_razor="蒙德"
 local prev,export=playMatch,olAIEvents
 local z,shots
 function playMatch(...)
- z={follow=0,followOwn=0,followMate=0,followOffers=0,followWolf=0,followDamage=0,afterHold=0,pending={},back=0,gone=0,instant=0,blockedJink=0,solo=0,shared=0,gifts=0,offeredGift=0,offers=0,strikes=0,own=0,partner=0,damage=0,ownDmg=0,mateDmg=0,dodged=0,far=0,wolf=0}
+ z={pending={},back=0,gone=0,instant=0,blockedJink=0,solo=0,shared=0,gifts=0,offeredGift=0,offers=0,strikes=0,own=0,partner=0,damage=0,ownDmg=0,mateDmg=0,dodged=0,far=0,wolf=0}
  shots={}
  return prev(...)
 end
@@ -79,44 +79,4 @@ fang:addEffect(fk.TargetSpecified,{
   end)
   u:addToPile(pile,id,false,fang.name,p)
  end
-})
-
-local chased="qc_razor_chased-turn"
-local function willing(p,t,source)
- return not P.friend(p,t) and (source==p or P.enemy(p,t)) and Coach90.chain(p,t,1)
-end
-fang:addEffect(fk.CardEffectCancelledOut,{
- can_trigger=function(_,_,t,p,d)
-  return p:hasSkill(fang.name) and not p.dead and d.from and d.to and d.to~=p and not d.to.dead and d.card.trueName=="slash" and
-   (d.from==p or d.from.id==p:getMark(tag)) and p:getMark(chased)==0 and
-   table.find(d.cardsResponded or {},function(c)return c.trueName=="jink" end)~=nil
- end,
- on_cost=function(_,_,_,p,d)
-  z.followOffers=z.followOffers+1
-  local c=Fk:cloneCard("thunder__slash")
-  return not p:prohibitUse(c) and not p:isProhibited(d.to,c) and P.scoped(p,willing,p,d.to,d.from)
- end,
- on_use=function(_,_,_,p,d)
-  p.room:setPlayerMark(p,chased,1)
-  local c=Fk:cloneCard("thunder__slash");c.skillName=fang.name
-  local kind=d.from==p and "own" or "partner"
-  if kind=="own" then z.followOwn=z.followOwn+1 else z.followMate=z.followMate+1 end
-  z.follow=z.follow+1
-  if #d.to:getPile(pile)>0 then z.afterHold=z.afterHold+1 end
-  if d.from.general=="qc_andrius" then z.followWolf=z.followWolf+1 end
-  if not p:inMyAttackRange(d.to)then z.far=z.far+1 end
-  shots[c]=kind
-  p.room:useCard{from=p,tos={d.to},card=c,extraUse=true,extra_data={bypass_distances=true,bypass_times=true}}
- end
-})
-fang:addEffect(fk.HpChanged,{
- global=true,can_refresh=function(_,_,t,p,d)return t==p and d.num<0 and d.damageEvent and shots[d.damageEvent.card] and not d.damageEvent.isVirtualDMG end,
- on_refresh=function(_,_,_,_,d)
-  local k=shots[d.damageEvent.card]=="own" and "ownDmg" or "mateDmg"
-  z[k]=z[k]-d.num;z.followDamage=z.followDamage-d.num
- end
-})
-fang:addEffect(fk.CardEffectCancelledOut,{
- global=true,can_refresh=function(_,_,t,p,d)return t==p and shots[d.card] and table.find(d.cardsResponded or {},function(c)return c.trueName=="jink" end) end,
- on_refresh=function()z.dodged=z.dodged+1 end
 })
