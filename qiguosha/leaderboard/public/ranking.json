@@ -1,0 +1,774 @@
+{
+  "version": 1,
+  "time": "2026-12-28T01:34:15+08:00",
+  "fixedBase": 57,
+  "liveBase": 34,
+  "provisional": true,
+  "rows": [
+    {
+      "name": "娜维娅",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 72.02,
+      "fixedRank": 1,
+      "live": 63.84,
+      "liveRank": 10,
+      "games": 1959,
+      "rates": [
+        33.96,
+        49.48,
+        39.41
+      ]
+    },
+    {
+      "name": "白术",
+      "status": "normal",
+      "ban": true,
+      "note": "",
+      "fixed": 69.99,
+      "fixedRank": 2,
+      "live": 67.13,
+      "liveRank": 2,
+      "games": 1767,
+      "rates": [
+        null,
+        49.9,
+        31.22
+      ]
+    },
+    {
+      "name": "玛拉妮",
+      "status": "old",
+      "ban": false,
+      "note": "新版评测中，暂列旧分",
+      "fixed": 68.78,
+      "fixedRank": 3,
+      "live": 66.86,
+      "liveRank": 3,
+      "games": 1959,
+      "rates": [
+        58.49,
+        48.63,
+        26.9
+      ]
+    },
+    {
+      "name": "仆人",
+      "status": "old",
+      "ban": false,
+      "note": "新版评测中，暂列旧分",
+      "fixed": 68.43,
+      "fixedRank": 4,
+      "live": 69.6,
+      "liveRank": 1,
+      "games": 1957,
+      "rates": [
+        61.01,
+        41.22,
+        28.79
+      ]
+    },
+    {
+      "name": "奈芙尔",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 67.23,
+      "fixedRank": 5,
+      "live": 66.17,
+      "liveRank": 5,
+      "games": 1959,
+      "rates": [
+        62.26,
+        46.77,
+        26.6
+      ]
+    },
+    {
+      "name": "阿贝多",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 66.95,
+      "fixedRank": 6,
+      "live": 61.04,
+      "liveRank": 23,
+      "games": 1959,
+      "rates": [
+        65.41,
+        44.53,
+        28.89
+      ]
+    },
+    {
+      "name": "北斗",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 66.5,
+      "fixedRank": 7,
+      "live": 63.33,
+      "liveRank": 11,
+      "games": 1959,
+      "rates": [
+        70.44,
+        45.51,
+        25.24
+      ]
+    },
+    {
+      "name": "莱依拉",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 66.28,
+      "fixedRank": 8,
+      "live": 61.79,
+      "liveRank": 18,
+      "games": 1959,
+      "rates": [
+        55.97,
+        46.32,
+        27.88
+      ]
+    },
+    {
+      "name": "卡齐娜",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 66.23,
+      "fixedRank": 9,
+      "live": 64.98,
+      "liveRank": 8,
+      "games": 1956,
+      "rates": [
+        71.07,
+        45.22,
+        26.65
+      ]
+    },
+    {
+      "name": "爱诺",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 66.09,
+      "fixedRank": 10,
+      "live": 62.26,
+      "liveRank": 16,
+      "games": 1958,
+      "rates": [
+        48.43,
+        46.88,
+        28.13
+      ]
+    },
+    {
+      "name": "纳西妲",
+      "status": "review",
+      "ban": false,
+      "note": "修订对局重算中，暂列原成绩",
+      "fixed": 65.85,
+      "fixedRank": 11,
+      "live": 61.4,
+      "liveRank": 20,
+      "games": 1958,
+      "rates": [
+        50.31,
+        45.53,
+        30.86
+      ]
+    },
+    {
+      "name": "克洛琳德",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 65.17,
+      "fixedRank": 12,
+      "live": 63.22,
+      "liveRank": 12,
+      "games": 1959,
+      "rates": [
+        61.64,
+        41.43,
+        28.01
+      ]
+    },
+    {
+      "name": "魈",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 65.16,
+      "fixedRank": 13,
+      "live": 65.89,
+      "liveRank": 6,
+      "games": 1957,
+      "rates": [
+        48.43,
+        44.3,
+        28.43
+      ]
+    },
+    {
+      "name": "法尔伽",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 65.11,
+      "fixedRank": 14,
+      "live": 66.25,
+      "liveRank": 4,
+      "games": 1959,
+      "rates": [
+        52.2,
+        41.89,
+        30.91
+      ]
+    },
+    {
+      "name": "凯亚",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 65.08,
+      "fixedRank": 15,
+      "live": 61.19,
+      "liveRank": 21,
+      "games": 1958,
+      "rates": [
+        50.94,
+        42.3,
+        26.88
+      ]
+    },
+    {
+      "name": "伊安珊",
+      "status": "review",
+      "ban": false,
+      "note": "修订对局重算中，暂列原成绩",
+      "fixed": 64.93,
+      "fixedRank": 16,
+      "live": 65.72,
+      "liveRank": 7,
+      "games": 1959,
+      "rates": [
+        67.92,
+        45.87,
+        23.83
+      ]
+    },
+    {
+      "name": "茜特菈莉",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 64.38,
+      "fixedRank": 17,
+      "live": 63.21,
+      "liveRank": 13,
+      "games": 1958,
+      "rates": [
+        61.01,
+        42.27,
+        28.49
+      ]
+    },
+    {
+      "name": "安德留斯",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 63.93,
+      "fixedRank": 18,
+      "live": 61.78,
+      "liveRank": 19,
+      "games": 1956,
+      "rates": [
+        45.91,
+        41.95,
+        28.98
+      ]
+    },
+    {
+      "name": "迪卢克",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 63.91,
+      "fixedRank": 19,
+      "live": 62.33,
+      "liveRank": 15,
+      "games": 1959,
+      "rates": [
+        59.75,
+        42.93,
+        23.98
+      ]
+    },
+    {
+      "name": "班尼特",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 62.5,
+      "fixedRank": 20,
+      "live": 64.08,
+      "liveRank": 9,
+      "games": 1951,
+      "rates": [
+        58.23,
+        42.54,
+        24.32
+      ]
+    },
+    {
+      "name": "多莉",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 62.31,
+      "fixedRank": 21,
+      "live": 57.74,
+      "liveRank": 32,
+      "games": 1958,
+      "rates": [
+        22.01,
+        41.23,
+        32.85
+      ]
+    },
+    {
+      "name": "荒泷一斗",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 62.21,
+      "fixedRank": 22,
+      "live": 62.36,
+      "liveRank": 14,
+      "games": 1958,
+      "rates": [
+        55.35,
+        40.48,
+        26.92
+      ]
+    },
+    {
+      "name": "特瓦林",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 62.03,
+      "fixedRank": 23,
+      "live": 57.33,
+      "liveRank": 33,
+      "games": 1959,
+      "rates": [
+        41.51,
+        40.0,
+        30.07
+      ]
+    },
+    {
+      "name": "若纳瓦",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 61.68,
+      "fixedRank": 24,
+      "live": 58.33,
+      "liveRank": 30,
+      "games": 1956,
+      "rates": [
+        47.17,
+        40.57,
+        29.27
+      ]
+    },
+    {
+      "name": "九条裟罗",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 61.59,
+      "fixedRank": 25,
+      "live": 59.77,
+      "liveRank": 25,
+      "games": 1956,
+      "rates": [
+        43.4,
+        40.53,
+        32.26
+      ]
+    },
+    {
+      "name": "枫原万叶",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 61.37,
+      "fixedRank": 26,
+      "live": 61.81,
+      "liveRank": 17,
+      "games": 1955,
+      "rates": [
+        49.37,
+        41.51,
+        27.62
+      ]
+    },
+    {
+      "name": "提纳里",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 61.35,
+      "fixedRank": 27,
+      "live": 60.23,
+      "liveRank": 24,
+      "games": 1957,
+      "rates": [
+        60.38,
+        42.4,
+        20.34
+      ]
+    },
+    {
+      "name": "莱欧斯利",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 60.9,
+      "fixedRank": 28,
+      "live": 61.11,
+      "liveRank": 22,
+      "games": 1956,
+      "rates": [
+        58.49,
+        38.55,
+        24.67
+      ]
+    },
+    {
+      "name": "达达利亚",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 60.41,
+      "fixedRank": 29,
+      "live": 59.21,
+      "liveRank": 28,
+      "games": 1956,
+      "rates": [
+        52.2,
+        40.88,
+        24.09
+      ]
+    },
+    {
+      "name": "瑶瑶",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 59.96,
+      "fixedRank": 30,
+      "live": 55.27,
+      "liveRank": 38,
+      "games": 1959,
+      "rates": [
+        43.4,
+        41.3,
+        25.39
+      ]
+    },
+    {
+      "name": "神里绫人",
+      "status": "normal",
+      "ban": true,
+      "note": "",
+      "fixed": 59.84,
+      "fixedRank": 31,
+      "live": 59.73,
+      "liveRank": 26,
+      "games": 1798,
+      "rates": [
+        null,
+        41.11,
+        23.33
+      ]
+    },
+    {
+      "name": "菲林斯",
+      "status": "review",
+      "ban": false,
+      "note": "修订对局重算中，暂列原成绩",
+      "fixed": 59.75,
+      "fixedRank": 32,
+      "live": 58.57,
+      "liveRank": 29,
+      "games": 1959,
+      "rates": [
+        54.72,
+        40.17,
+        22.84
+      ]
+    },
+    {
+      "name": "琳妮特",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 59.65,
+      "fixedRank": 33,
+      "live": 58.15,
+      "liveRank": 31,
+      "games": 1956,
+      "rates": [
+        43.4,
+        39.74,
+        25.91
+      ]
+    },
+    {
+      "name": "宵宫",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 59.53,
+      "fixedRank": 34,
+      "live": 59.29,
+      "liveRank": 27,
+      "games": 1959,
+      "rates": [
+        40.88,
+        36.46,
+        22.71
+      ]
+    },
+    {
+      "name": "嘉明",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 59.37,
+      "fixedRank": 35,
+      "live": 55.57,
+      "liveRank": 37,
+      "games": 1958,
+      "rates": [
+        54.09,
+        38.31,
+        22.68
+      ]
+    },
+    {
+      "name": "基尼奇",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 58.35,
+      "fixedRank": 36,
+      "live": 54.69,
+      "liveRank": 39,
+      "games": 1958,
+      "rates": [
+        51.57,
+        39.11,
+        23.09
+      ]
+    },
+    {
+      "name": "凝光",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 58.1,
+      "fixedRank": 37,
+      "live": 55.73,
+      "liveRank": 35,
+      "games": 1957,
+      "rates": [
+        47.8,
+        39.68,
+        23.03
+      ]
+    },
+    {
+      "name": "温迪",
+      "status": "review",
+      "ban": false,
+      "note": "修订对局重算中，暂列原成绩",
+      "fixed": 57.93,
+      "fixedRank": 38,
+      "live": 56.53,
+      "liveRank": 34,
+      "games": 1957,
+      "rates": [
+        44.03,
+        39.01,
+        27.15
+      ]
+    },
+    {
+      "name": "迪希雅",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 57.48,
+      "fixedRank": 39,
+      "live": 55.7,
+      "liveRank": 36,
+      "games": 1956,
+      "rates": [
+        38.36,
+        38.69,
+        28.66
+      ]
+    },
+    {
+      "name": "五郎",
+      "status": "normal",
+      "ban": false,
+      "note": "",
+      "fixed": 54.78,
+      "fixedRank": 40,
+      "live": 53.03,
+      "liveRank": 42,
+      "games": 1958,
+      "rates": [
+        25.79,
+        38.35,
+        26.19
+      ]
+    },
+    {
+      "name": "赛诺",
+      "status": "old",
+      "ban": false,
+      "note": "新版评测中，暂列旧分",
+      "fixed": 54.45,
+      "fixedRank": 41,
+      "live": 54.68,
+      "liveRank": 40,
+      "games": 1958,
+      "rates": [
+        38.99,
+        36.61,
+        23.17
+      ]
+    },
+    {
+      "name": "林尼",
+      "status": "old",
+      "ban": false,
+      "note": "新版评测中，暂列旧分",
+      "fixed": 54.1,
+      "fixedRank": 42,
+      "live": 49.75,
+      "liveRank": 44,
+      "games": 1958,
+      "rates": [
+        44.65,
+        37.63,
+        22.95
+      ]
+    },
+    {
+      "name": "八重神子",
+      "status": "old",
+      "ban": false,
+      "note": "新版评测中，暂列旧分",
+      "fixed": 53.7,
+      "fixedRank": 43,
+      "live": 50.92,
+      "liveRank": 43,
+      "games": 1958,
+      "rates": [
+        44.65,
+        34.23,
+        22.08
+      ]
+    },
+    {
+      "name": "雷泽",
+      "status": "testing",
+      "ban": false,
+      "note": "纯扣牌版暂估",
+      "fixed": 52.06,
+      "fixedRank": 44,
+      "live": 53.28,
+      "liveRank": 41,
+      "games": 1957,
+      "rates": [
+        42.77,
+        33.97,
+        23.32
+      ]
+    },
+    {
+      "name": "流浪者",
+      "status": "review",
+      "ban": false,
+      "note": "修订对局重算中，暂列原成绩",
+      "fixed": 48.63,
+      "fixedRank": 45,
+      "live": 48.44,
+      "liveRank": 45,
+      "games": 1958,
+      "rates": [
+        31.45,
+        33.42,
+        20.67
+      ]
+    }
+  ],
+  "progress": {
+    "done": 37589,
+    "total": 75004,
+    "valid": 37383,
+    "excluded": 134,
+    "unresolved": 68,
+    "errors": 4,
+    "tasks": [
+      [
+        "旧将修订",
+        16025,
+        23090
+      ],
+      [
+        "雷泽",
+        3167,
+        3626
+      ],
+      [
+        "仆人",
+        909,
+        6165
+      ],
+      [
+        "玛拉妮",
+        821,
+        6071
+      ],
+      [
+        "林尼",
+        456,
+        5945
+      ],
+      [
+        "八重神子",
+        447,
+        6691
+      ],
+      [
+        "赛诺",
+        182,
+        7834
+      ]
+    ]
+  }
+}
