@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "time": "2026-12-28T20:28:34+08:00",
+  "time": "2026-12-28T23:51:39+08:00",
   "fixedBase": 57,
   "liveBase": 34,
   "provisional": true,
@@ -310,28 +310,12 @@
       ]
     },
     {
-      "name": "可莉",
-      "status": "testing",
-      "ban": false,
-      "note": "云端正式赛评测中，固定分暂估，互打池待测",
-      "fixed": 62.5,
-      "fixedRank": 20,
-      "live": null,
-      "liveRank": null,
-      "games": 1713,
-      "rates": [
-        52.11,
-        41.98,
-        22.64
-      ]
-    },
-    {
       "name": "班尼特",
       "status": "normal",
       "ban": false,
       "note": "",
       "fixed": 62.5,
-      "fixedRank": 21,
+      "fixedRank": 20,
       "live": 64.08,
       "liveRank": 9,
       "games": 1951,
@@ -347,7 +331,7 @@
       "ban": false,
       "note": "",
       "fixed": 62.31,
-      "fixedRank": 22,
+      "fixedRank": 21,
       "live": 57.74,
       "liveRank": 32,
       "games": 1958,
@@ -363,7 +347,7 @@
       "ban": false,
       "note": "",
       "fixed": 62.21,
-      "fixedRank": 23,
+      "fixedRank": 22,
       "live": 62.36,
       "liveRank": 14,
       "games": 1958,
@@ -371,6 +355,22 @@
         55.35,
         40.48,
         26.92
+      ]
+    },
+    {
+      "name": "可莉",
+      "status": "testing",
+      "ban": false,
+      "note": "云端正式赛评测中，固定分暂估，互打池待测",
+      "fixed": 62.09,
+      "fixedRank": 23,
+      "live": null,
+      "liveRank": null,
+      "games": 1957,
+      "rates": [
+        51.57,
+        41.92,
+        22.15
       ]
     },
     {
@@ -743,46 +743,46 @@
     }
   ],
   "progress": {
-    "done": 50780,
+    "done": 52666,
     "total": 78892,
-    "valid": 50560,
+    "valid": 52443,
     "excluded": 134,
-    "unresolved": 80,
-    "errors": 6,
+    "unresolved": 82,
+    "errors": 7,
     "tasks": [
       [
         "旧将修订",
-        18956,
+        19525,
         23090
       ],
       [
         "仆人",
-        2477,
+        2675,
         6165
       ],
       [
         "玛拉妮",
-        2399,
+        2600,
         6071
       ],
       [
         "林尼",
-        2079,
+        2317,
         5945
       ],
       [
         "八重神子",
-        2332,
+        2586,
         6691
       ],
       [
         "赛诺",
-        1614,
+        1798,
         7834
       ],
       [
         "可莉",
-        1715,
+        1957,
         3888
       ]
     ]
