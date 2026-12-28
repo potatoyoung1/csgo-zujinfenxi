@@ -1,33 +1,17 @@
 {
   "version": 1,
-  "time": "2026-12-28T02:28:34+08:00",
+  "time": "2026-12-28T08:27:21+08:00",
   "fixedBase": 57,
   "liveBase": 34,
   "provisional": true,
   "rows": [
-    {
-      "name": "可莉",
-      "status": "testing",
-      "ban": false,
-      "note": "云端正式赛评测中，固定分暂估，互打池待测",
-      "fixed": 77.55,
-      "fixedRank": 1,
-      "live": null,
-      "liveRank": null,
-      "games": 52,
-      "rates": [
-        66.67,
-        61.93,
-        18.92
-      ]
-    },
     {
       "name": "娜维娅",
       "status": "normal",
       "ban": false,
       "note": "",
       "fixed": 72.02,
-      "fixedRank": 2,
+      "fixedRank": 1,
       "live": 63.84,
       "liveRank": 10,
       "games": 1959,
@@ -43,7 +27,7 @@
       "ban": true,
       "note": "",
       "fixed": 69.99,
-      "fixedRank": 3,
+      "fixedRank": 2,
       "live": 67.13,
       "liveRank": 2,
       "games": 1767,
@@ -59,7 +43,7 @@
       "ban": false,
       "note": "新版评测中，暂列旧分",
       "fixed": 68.78,
-      "fixedRank": 4,
+      "fixedRank": 3,
       "live": 66.86,
       "liveRank": 3,
       "games": 1959,
@@ -67,6 +51,22 @@
         58.49,
         48.63,
         26.9
+      ]
+    },
+    {
+      "name": "可莉",
+      "status": "testing",
+      "ban": false,
+      "note": "云端正式赛评测中，固定分暂估，互打池待测",
+      "fixed": 68.53,
+      "fixedRank": 4,
+      "live": null,
+      "liveRank": null,
+      "games": 129,
+      "rates": [
+        50.0,
+        48.75,
+        24.2
       ]
     },
     {
@@ -589,7 +589,7 @@
       "fixed": 58.35,
       "fixedRank": 37,
       "live": 54.69,
-      "liveRank": 39,
+      "liveRank": 40,
       "games": 1958,
       "rates": [
         51.57,
@@ -669,7 +669,7 @@
       "fixed": 54.45,
       "fixedRank": 42,
       "live": 54.68,
-      "liveRank": 40,
+      "liveRank": 41,
       "games": 1958,
       "rates": [
         38.99,
@@ -716,8 +716,8 @@
       "note": "纯扣牌版暂估",
       "fixed": 52.06,
       "fixedRank": 45,
-      "live": 53.55,
-      "liveRank": 41,
+      "live": 55.12,
+      "liveRank": 39,
       "games": 1957,
       "rates": [
         42.77,
@@ -743,51 +743,51 @@
     }
   ],
   "progress": {
-    "done": 38303,
+    "done": 39001,
     "total": 78892,
-    "valid": 38096,
+    "valid": 38793,
     "excluded": 134,
-    "unresolved": 69,
+    "unresolved": 70,
     "errors": 4,
     "tasks": [
       [
         "旧将修订",
-        16183,
+        16370,
         23090
       ],
       [
         "雷泽",
-        3231,
+        3291,
         3626
       ],
       [
         "仆人",
-        991,
+        1064,
         6165
       ],
       [
         "玛拉妮",
-        912,
+        989,
         6071
       ],
       [
         "林尼",
-        545,
+        620,
         5945
       ],
       [
         "八重神子",
-        538,
+        625,
         6691
       ],
       [
         "赛诺",
-        267,
+        329,
         7834
       ],
       [
         "可莉",
-        54,
+        131,
         3888
       ]
     ]
