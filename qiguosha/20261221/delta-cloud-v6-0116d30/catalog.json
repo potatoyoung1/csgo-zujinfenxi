@@ -11,6 +11,12 @@
     "live": 39740,
     "native": 29784
   },
-  "recorded": 0,
-  "shards": []
+  "recorded": 500,
+  "shards": [
+    {
+      "file": "part-000001.jsonl.gz",
+      "count": 500,
+      "sha256": "2ae64a8e270491cf7b14cf3354a48b0def03b087de7157f44582ec7da5ceba18"
+    }
+  ]
 }
