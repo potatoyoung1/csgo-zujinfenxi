@@ -150,8 +150,7 @@ local function proposal(q,n)
   return best,4+(t.hp==1 and 4 or 0)+(t:isKongcheng() and 2 or 0)
  end
 end
--- Each actual use contributes one (user, name) pair to the current turn.
--- A response played via RespondCard is not a use. A rescue Peach is a use.
+-- Only the turn owner's actual uses, including self-rescue and saving another player.
 local history="furina_history-turn"
 local prompted="furina_prompted-phase"
 local function eligible(c)
@@ -160,7 +159,7 @@ local function eligible(c)
 end
 cheer:addEffect(fk.CardUsing,{
  can_refresh=function(_,_,t,p,d)
-  return p:hasSkill(cheer.name) and not p.dead and t and d.from==t and eligible(d.card)
+  return p:hasSkill(cheer.name) and not p.dead and t and t==p.room.current and d.from==t and eligible(d.card)
     and not (active and (active.use==d or active.card==d.card))
     and not table.contains(d.card.skillNames or {},cheer.name)
  end,
@@ -174,12 +173,12 @@ cheer:addEffect(fk.CardUsing,{
   if t~=p.room.current then z.offTurn=z.offTurn+1 end
  end
 })
--- Deduplicate only after removing this invitee's own uses.
+-- The turn owner cannot replay their own card, even after awakening.
 local function choices(p,q)
  local a,seen={},{}
- if q.dead or q.hp<=0 or (p==q and p:getMark(aw)==0) then return a end
+ if q==p.room.current or q.dead or q.hp<=0 or (p==q and p:getMark(aw)==0) then return a end
  for _,x in ipairs(p:getTableMark(history))do
-  if x.id~=q.id and not seen[x.name] then
+  if x.id==p.room.current.id and x.id~=q.id and not seen[x.name] then
    seen[x.name]=true
    local c=clone(x.name)
    if (c.trueName~="analeptic" or (q.drank or 0)==0) and #c:getAvailableTargets(q)>0 then
@@ -263,7 +262,7 @@ cheer:addEffect(fk.EventPhaseStart,{
   r:setPlayerMark(p,er,1);r:setPlayerMark(p,meter,paidFrom-3)
   z.invite=z.invite+1
   local x=assert(bestCard(p,q,list))
-  assert(x.id~=q.id and (q~=p or p:getMark(aw)==1))
+  assert(x.id==t.id and x.id~=q.id and (q~=p or p:getMark(aw)==1))
   local n=x.name
   local a={round=round(p),actor=x.seat,turnOwner=t.seat,invited=q.seat,name=n,options=#list,
     before=paidFrom,after=p:getMark(meter),accepted=false,aw=p:getMark(aw)}
