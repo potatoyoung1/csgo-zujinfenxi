@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "time": "2026-12-28T08:27:21+08:00",
+  "time": "2026-12-28T11:30:16+08:00",
   "fixedBase": 57,
   "liveBase": 34,
   "provisional": true,
@@ -54,28 +54,12 @@
       ]
     },
     {
-      "name": "可莉",
-      "status": "testing",
-      "ban": false,
-      "note": "云端正式赛评测中，固定分暂估，互打池待测",
-      "fixed": 68.53,
-      "fixedRank": 4,
-      "live": null,
-      "liveRank": null,
-      "games": 129,
-      "rates": [
-        50.0,
-        48.75,
-        24.2
-      ]
-    },
-    {
       "name": "仆人",
       "status": "old",
       "ban": false,
       "note": "新版评测中，暂列旧分",
       "fixed": 68.43,
-      "fixedRank": 5,
+      "fixedRank": 4,
       "live": 69.6,
       "liveRank": 1,
       "games": 1957,
@@ -91,7 +75,7 @@
       "ban": false,
       "note": "",
       "fixed": 67.23,
-      "fixedRank": 6,
+      "fixedRank": 5,
       "live": 66.17,
       "liveRank": 5,
       "games": 1959,
@@ -107,7 +91,7 @@
       "ban": false,
       "note": "",
       "fixed": 66.95,
-      "fixedRank": 7,
+      "fixedRank": 6,
       "live": 61.04,
       "liveRank": 23,
       "games": 1959,
@@ -123,7 +107,7 @@
       "ban": false,
       "note": "",
       "fixed": 66.5,
-      "fixedRank": 8,
+      "fixedRank": 7,
       "live": 63.33,
       "liveRank": 11,
       "games": 1959,
@@ -139,7 +123,7 @@
       "ban": false,
       "note": "",
       "fixed": 66.28,
-      "fixedRank": 9,
+      "fixedRank": 8,
       "live": 61.79,
       "liveRank": 18,
       "games": 1959,
@@ -155,7 +139,7 @@
       "ban": false,
       "note": "",
       "fixed": 66.23,
-      "fixedRank": 10,
+      "fixedRank": 9,
       "live": 64.98,
       "liveRank": 8,
       "games": 1956,
@@ -171,7 +155,7 @@
       "ban": false,
       "note": "",
       "fixed": 66.09,
-      "fixedRank": 11,
+      "fixedRank": 10,
       "live": 62.26,
       "liveRank": 16,
       "games": 1958,
@@ -187,7 +171,7 @@
       "ban": false,
       "note": "修订对局重算中，暂列原成绩",
       "fixed": 65.85,
-      "fixedRank": 12,
+      "fixedRank": 11,
       "live": 61.4,
       "liveRank": 20,
       "games": 1958,
@@ -203,7 +187,7 @@
       "ban": false,
       "note": "",
       "fixed": 65.17,
-      "fixedRank": 13,
+      "fixedRank": 12,
       "live": 63.22,
       "liveRank": 12,
       "games": 1959,
@@ -219,7 +203,7 @@
       "ban": false,
       "note": "",
       "fixed": 65.16,
-      "fixedRank": 14,
+      "fixedRank": 13,
       "live": 65.89,
       "liveRank": 6,
       "games": 1957,
@@ -235,7 +219,7 @@
       "ban": false,
       "note": "",
       "fixed": 65.11,
-      "fixedRank": 15,
+      "fixedRank": 14,
       "live": 66.25,
       "liveRank": 4,
       "games": 1959,
@@ -251,7 +235,7 @@
       "ban": false,
       "note": "",
       "fixed": 65.08,
-      "fixedRank": 16,
+      "fixedRank": 15,
       "live": 61.19,
       "liveRank": 21,
       "games": 1958,
@@ -267,7 +251,7 @@
       "ban": false,
       "note": "修订对局重算中，暂列原成绩",
       "fixed": 64.93,
-      "fixedRank": 17,
+      "fixedRank": 16,
       "live": 65.72,
       "liveRank": 7,
       "games": 1959,
@@ -283,7 +267,7 @@
       "ban": false,
       "note": "",
       "fixed": 64.38,
-      "fixedRank": 18,
+      "fixedRank": 17,
       "live": 63.21,
       "liveRank": 13,
       "games": 1958,
@@ -299,7 +283,7 @@
       "ban": false,
       "note": "B 版，奔狼影袭弃一张基本手牌，北风之魂免费",
       "fixed": 63.93,
-      "fixedRank": 19,
+      "fixedRank": 18,
       "live": 61.78,
       "liveRank": 19,
       "games": 1956,
@@ -315,7 +299,7 @@
       "ban": false,
       "note": "",
       "fixed": 63.91,
-      "fixedRank": 20,
+      "fixedRank": 19,
       "live": 62.33,
       "liveRank": 15,
       "games": 1959,
@@ -331,7 +315,7 @@
       "ban": false,
       "note": "",
       "fixed": 62.5,
-      "fixedRank": 21,
+      "fixedRank": 20,
       "live": 64.08,
       "liveRank": 9,
       "games": 1951,
@@ -339,6 +323,22 @@
         58.23,
         42.54,
         24.32
+      ]
+    },
+    {
+      "name": "可莉",
+      "status": "testing",
+      "ban": false,
+      "note": "云端正式赛评测中，固定分暂估，互打池待测",
+      "fixed": 62.43,
+      "fixedRank": 21,
+      "live": null,
+      "liveRank": null,
+      "games": 710,
+      "rates": [
+        51.92,
+        41.03,
+        23.46
       ]
     },
     {
@@ -589,7 +589,7 @@
       "fixed": 58.35,
       "fixedRank": 37,
       "live": 54.69,
-      "liveRank": 40,
+      "liveRank": 39,
       "games": 1958,
       "rates": [
         51.57,
@@ -669,7 +669,7 @@
       "fixed": 54.45,
       "fixedRank": 42,
       "live": 54.68,
-      "liveRank": 41,
+      "liveRank": 40,
       "games": 1958,
       "rates": [
         38.99,
@@ -711,13 +711,13 @@
     },
     {
       "name": "雷泽",
-      "status": "testing",
+      "status": "review",
       "ban": false,
-      "note": "纯扣牌版暂估",
+      "note": "独立测评完成，请查看核对数据。纯扣牌版，1 局引擎异常不计胜负，等待同桌复核，分数暂估",
       "fixed": 52.06,
       "fixedRank": 45,
-      "live": 55.12,
-      "liveRank": 39,
+      "live": 54.5,
+      "liveRank": 41,
       "games": 1957,
       "rates": [
         42.77,
@@ -743,51 +743,51 @@
     }
   ],
   "progress": {
-    "done": 39001,
+    "done": 43573,
     "total": 78892,
-    "valid": 38793,
+    "valid": 43358,
     "excluded": 134,
-    "unresolved": 70,
-    "errors": 4,
+    "unresolved": 75,
+    "errors": 6,
     "tasks": [
       [
         "旧将修订",
-        16370,
+        17286,
         23090
       ],
       [
         "雷泽",
-        3291,
+        3626,
         3626
       ],
       [
         "仆人",
-        1064,
+        1603,
         6165
       ],
       [
         "玛拉妮",
-        989,
+        1509,
         6071
       ],
       [
         "林尼",
-        620,
+        1187,
         5945
       ],
       [
         "八重神子",
-        625,
+        1260,
         6691
       ],
       [
         "赛诺",
-        329,
+        805,
         7834
       ],
       [
         "可莉",
-        131,
+        715,
         3888
       ]
     ]
