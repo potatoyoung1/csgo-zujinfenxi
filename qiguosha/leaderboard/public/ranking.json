@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "time": "2026-12-28T14:28:34+08:00",
+  "time": "2026-12-28T17:27:46+08:00",
   "fixedBase": 57,
   "liveBase": 34,
   "provisional": true,
@@ -278,28 +278,12 @@
       ]
     },
     {
-      "name": "可莉",
-      "status": "testing",
-      "ban": false,
-      "note": "云端正式赛评测中，固定分暂估，互打池待测",
-      "fixed": 63.98,
-      "fixedRank": 18,
-      "live": null,
-      "liveRank": null,
-      "games": 1089,
-      "rates": [
-        55.95,
-        42.34,
-        24.32
-      ]
-    },
-    {
       "name": "安德留斯",
       "status": "normal",
       "ban": false,
       "note": "B 版，奔狼影袭弃一张基本手牌，北风之魂免费",
       "fixed": 63.93,
-      "fixedRank": 19,
+      "fixedRank": 18,
       "live": 61.78,
       "liveRank": 19,
       "games": 1956,
@@ -315,7 +299,7 @@
       "ban": false,
       "note": "",
       "fixed": 63.91,
-      "fixedRank": 20,
+      "fixedRank": 19,
       "live": 62.33,
       "liveRank": 15,
       "games": 1959,
@@ -323,6 +307,22 @@
         59.75,
         42.93,
         23.98
+      ]
+    },
+    {
+      "name": "可莉",
+      "status": "testing",
+      "ban": false,
+      "note": "云端正式赛评测中，固定分暂估，互打池待测",
+      "fixed": 63.1,
+      "fixedRank": 20,
+      "live": null,
+      "liveRank": null,
+      "games": 1372,
+      "rates": [
+        55.86,
+        41.41,
+        23.9
       ]
     },
     {
@@ -743,16 +743,16 @@
     }
   ],
   "progress": {
-    "done": 46294,
+    "done": 48442,
     "total": 78892,
-    "valid": 46078,
+    "valid": 48225,
     "excluded": 134,
-    "unresolved": 76,
+    "unresolved": 77,
     "errors": 6,
     "tasks": [
       [
         "旧将修订",
-        17923,
+        18410,
         23090
       ],
       [
@@ -762,32 +762,32 @@
       ],
       [
         "仆人",
-        1928,
+        2181,
         6165
       ],
       [
         "玛拉妮",
-        1849,
+        2118,
         6071
       ],
       [
         "林尼",
-        1522,
+        1819,
         5945
       ],
       [
         "八重神子",
-        1660,
+        1967,
         6691
       ],
       [
         "赛诺",
-        1115,
+        1365,
         7834
       ],
       [
         "可莉",
-        1089,
+        1374,
         3888
       ]
     ]
