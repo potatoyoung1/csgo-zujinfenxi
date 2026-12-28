@@ -1,0 +1,16 @@
+{
+  "engine": "bf10b77dcbb0e3c7cb3630d44a481f6d7d61db385da524b3d70d30e9f6d248ac",
+  "version": "v6-events-duel-ban6",
+  "weights": [
+    70,
+    10,
+    20
+  ],
+  "target": {
+    "fixed": 89796,
+    "live": 39740,
+    "native": 29784
+  },
+  "recorded": 0,
+  "shards": []
+}
