@@ -1,0 +1,17 @@
+{
+  "commit": "b9422f3781f242c7b4428b213f264743ba71b0f6",
+  "engine": "78c4880075f7bba0336a860daf7bc93d1c3690ee50da08bb595a4f24d01ce483",
+  "version": "v6-events-duel-ban6",
+  "weights": [
+    70,
+    10,
+    20
+  ],
+  "target": {
+    "fixed": 1959,
+    "live": 1932
+  },
+  "recorded": 0,
+  "shards": [],
+  "swaps_sha256": "fb6900d769eaa62685ac368eb0fcfbb53c14282d5a031082ca1170dec5233b0f"
+}
