@@ -11,7 +11,13 @@
     "fixed": 1959,
     "live": 1938
   },
-  "recorded": 0,
-  "shards": [],
+  "recorded": 500,
+  "shards": [
+    {
+      "file": "part-000001.jsonl.gz",
+      "count": 500,
+      "sha256": "9465ffec9f56bd84e45cc3d4e7d46d912a4fe05beb893d2140b0236cdda4295c"
+    }
+  ],
   "swaps_sha256": "f21d70cfb66db28f2b8b2333c88410073a398b0cc65846b93da977ace8d1a5dc"
 }
