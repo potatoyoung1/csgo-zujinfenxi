@@ -1,0 +1,37 @@
+{
+  "hp_commit": "07da51afb1201c9496df7ef3cc8f1bcf65e27029",
+  "furina_commit": "aa6c719a4dc017fcfe012ca6c0e5157f18cfc301",
+  "commit": "262916fd074f16e066eae5249047c42e8916e1e8",
+  "engine": "770bbc340a6fbaf4c400aeb38ba81cf498b6e67032beaab0f190c140672c9694",
+  "version": "v6-events-duel-ban6",
+  "weights": [
+    70,
+    10,
+    20
+  ],
+  "target": {
+    "fixed": 3918,
+    "genshin/\u5a1c\u7ef4\u5a05fixed": 1959,
+    "genshin/\u5a1c\u7ef4\u5a05fixedSeat": 1959,
+    "fixedSeat": 3918,
+    "genshin/\u4f0a\u5b89\u73cafixed": 1959,
+    "genshin/\u4f0a\u5b89\u73cafixedSeat": 1959,
+    "live": 9014,
+    "genshin/\u5a1c\u7ef4\u5a05live": 5200,
+    "genshin/\u5a1c\u7ef4\u5a05liveSeat": 1938,
+    "liveSeat": 3876,
+    "genshin/\u4f0a\u5b89\u73calive": 4382,
+    "genshin/\u4f0a\u5b89\u73caliveSeat": 1938,
+    "both": 568,
+    "overlapRF": 1053
+  },
+  "recorded": 500,
+  "shards": [
+    {
+      "file": "part-000001.jsonl.gz",
+      "count": 500,
+      "sha256": "2b50fa8133b567cf8a894ac4ed52ab6b59b826146f4367fbff5c2594b83c391d"
+    }
+  ],
+  "swaps_sha256": "5128214d44ff649d61052d3fcd7820f2ac9e1e9bcd31d245e45b990efb88f4e2"
+}
