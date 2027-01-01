@@ -28,6 +28,17 @@ local function team(p,t)
  if p.role=="renegade" or t.role=="renegade" then return 0 end
  return ((p.role=="rebel")== (t.role=="rebel")) and 1 or -1
 end
+local function tryOne(p,cause)
+ if p.hp~=1 or p.dead or p:getMark(aw)~=0 or p:getMark(meter)~=5 or not p:hasSkill(wake.name) then return end
+ z.wake=z.wake+1;z.awRound=round(p);z.awHp=p.hp;z.awPoints=p:getMark(meter);z.awCause=cause
+ assert(z.wake==1)
+ p.room:setPlayerMark(p,aw,1);p.room:setPlayerMark(p,meter,0)
+ assert(p.hp==1)
+end
+wake:addEffect(fk.EnterDying,{
+ can_refresh=function(_,_,t,p)return t==p and p:hasSkill(wake.name) end,
+ on_refresh=function(_,_,t,p)z.dyings=z.dyings+1 end
+})
 cheer:addEffect(fk.HpChanged,{
  can_refresh=function(_,_,t,p,d)return p:hasSkill(cheer.name) and not p.dead and d.num~=0 end,
  on_refresh=function(_,_,t,p,d)
@@ -39,26 +50,7 @@ cheer:addEffect(fk.HpChanged,{
    end
    if p:getMark(mark)==0 then p.room:setPlayerMark(p,mark,1);gain(p,k) end
   end
- end
-})
-wake:addEffect(fk.EnterDying,{
- priority=10,
- can_refresh=function(_,_,t,p)return t==p and p:hasSkill(wake.name) end,
- on_refresh=function(_,_,t,p)
-  z.dyings=z.dyings+1
-  if p:getMark(aw)==0 and p:getMark(meter)<5 then z.short=z.short+1 end
- end,
- can_trigger=function(_,_,t,p)return t==p and p.dying and p.hp<1 and p:hasSkill(wake.name) and p:getMark(aw)==0 and p:getMark(meter)==5 end,
- on_cost=Util.TrueFunc,
- on_use=function(_,_,_,p)
-  z.wake=z.wake+1;z.awRound=round(p);assert(z.wake==1)
-  p.room:setPlayerMark(p,aw,1);p.room:setPlayerMark(p,meter,0)
-  local before=p.hp
-  assert(before<=0)
-  if before==0 then z.awAtZero=1 else z.awNegative=1 end
-  z.awLast=z.awLastPending and 1 or 0
-  Q.heal(p,p,wake.name);z.awHeal=math.max(0,p.hp-before)
-  if p.hp>0 then z.awSelfSave=1 end
+  tryOne(p,t==p and (d.num<0 and "selfLoss" or "selfHeal") or "other")
  end
 })
 local function chooseSalon(p,t)
@@ -225,6 +217,7 @@ local function bestCard(p,q,list)
  return best,score
 end
 local function invite(p)
+ if p:getMark(meter)<3 then return end
  local pick,score=nil,-1
  for _,q in ipairs(p.room.alive_players)do
   if q==p or P.friend(p,q) then
@@ -298,7 +291,7 @@ ode:addEffect(fk.CardUseFinished,{
  can_refresh=function(_,_,t,p,d)
   return active and p==active.owner and active.play.used and active.from==t and d.card==active.card and t~=p and fontaine(t) and isLord(p) and not p.dead
  end,
- on_refresh=function(_,_,t,p,d)z.odeProc=z.odeProc+1;gain(p,"ode") end
+ on_refresh=function(_,_,t,p,d)z.odeProc=z.odeProc+1;gain(p,"ode");tryOne(p,"ode") end
 })
 salon:addEffect(fk.HpChanged,{
  global=true,
