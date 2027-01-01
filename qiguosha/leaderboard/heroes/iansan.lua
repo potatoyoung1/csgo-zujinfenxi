@@ -1,7 +1,7 @@
 local Q,P=MixedRules,PublicAI
 local train=Q.skill("iansan_train","极限训练",{Skill.Compulsory})
 local force=Q.skill("iansan_execute","强势执行")
-Q.general("iansan","伊安珊","shu",4,true,{train,force})
+Q.general("iansan","伊安珊","shu",5,true,{train,force})
 local play,output=playMatch,olAIEvents
 local z,pending,trainee,active,phase
 local function own(p)return p and p.general=="qc_iansan"end
