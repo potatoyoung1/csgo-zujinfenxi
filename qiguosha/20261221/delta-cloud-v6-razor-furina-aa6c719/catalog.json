@@ -23,7 +23,7 @@
     "genshin/\u8299\u5b81\u5a1cliveSeat": 1938,
     "both": 266
   },
-  "recorded": 1000,
+  "recorded": 1500,
   "shards": [
     {
       "file": "part-000001.jsonl.gz",
@@ -34,7 +34,51 @@
       "file": "part-000501.jsonl.gz",
       "count": 500,
       "sha256": "03d570b8b41d3a65f88868048cb7d02523204c9c5cda7cc0df45ddd509ebaed5"
+    },
+    {
+      "file": "part-001001.jsonl.gz",
+      "count": 500,
+      "sha256": "b80fcb5ab362e00534434c4da1373dbf0df92d7a2a8191782ca4ecfa3691c8e7"
     }
   ],
-  "swaps_sha256": "5128214d44ff649d61052d3fcd7820f2ac9e1e9bcd31d245e45b990efb88f4e2"
+  "swaps_sha256": "5128214d44ff649d61052d3fcd7820f2ac9e1e9bcd31d245e45b990efb88f4e2",
+  "routing": {
+    "archive_target": 7734,
+    "superseded": [
+      163159,
+      163154,
+      163184,
+      163192,
+      163204,
+      163205,
+      163211,
+      163219,
+      163220,
+      163222,
+      163221,
+      163223,
+      163256,
+      163260,
+      163257,
+      163265,
+      163263,
+      163274,
+      163288,
+      163290,
+      163306,
+      163309,
+      163314,
+      163345,
+      163353,
+      163358,
+      163361,
+      163362,
+      163368,
+      163373,
+      163375,
+      163376
+    ],
+    "active": 7702,
+    "replacement": "delta-cloud-v6-iansan-navia-07da51a"
+  }
 }
