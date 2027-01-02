@@ -23,7 +23,7 @@
     "genshin/\u8299\u5b81\u5a1cliveSeat": 1938,
     "both": 266
   },
-  "recorded": 4000,
+  "recorded": 4500,
   "shards": [
     {
       "file": "part-000001.jsonl.gz",
@@ -64,6 +64,11 @@
       "file": "part-003501.jsonl.gz",
       "count": 500,
       "sha256": "4895dc83919e2da7ae64abced80262f13c5341a567375be487243133abf56e1a"
+    },
+    {
+      "file": "part-004001.jsonl.gz",
+      "count": 500,
+      "sha256": "e09f31a35e64ff7286014f1f14f2e2d6090a4762942f9f3c819f6840296ee7a6"
     }
   ],
   "swaps_sha256": "5128214d44ff649d61052d3fcd7820f2ac9e1e9bcd31d245e45b990efb88f4e2",
